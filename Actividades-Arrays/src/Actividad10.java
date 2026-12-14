@@ -14,9 +14,7 @@ public class Actividad10 {
                 System.out.print(a[p] + "]");
         } else {
                 System.out.print(a[p] + ", ");
-            }
-    }
-
-
+            }   
+        }
     }
 }
